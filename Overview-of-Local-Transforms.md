@@ -8,4 +8,6 @@ From GraphAPI User to Maltego Affiliation.
 
 From Maltego Facebook Object to GraphAPI Connections.
 
-From GraphAPI Event to Maltego Affiliation. 
+From GraphAPI Event to Maltego Affiliation.
+
+From GraphAPI Group to Maltego Affiliation. 
