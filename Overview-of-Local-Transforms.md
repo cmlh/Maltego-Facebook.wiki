@@ -19,3 +19,7 @@ From GraphAPI Photo ID to:
 From GraphAPI Album ID to:
 1. "name" and "link".
 1. "picture" Connection.
+
+From Selenium-RC to Facebook "Privacy"
+
+To Bookmarked
