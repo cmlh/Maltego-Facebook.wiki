@@ -37,3 +37,7 @@ The Entities.csv file is the tracking spreadsheet of the configuration of each i
 ### ./Build
 
 Various shell scripts used to bundle each release, which are subsequently transferred to ./Releases.
+
+### ./Releases
+
+Available for download from Google Code at [OSINT](https://code.google.com/p/osint/downloads/list?can=2&q=Facebook) and [Maltego](https://code.google.com/p/maltego/downloads/list?can=2&q=Facebook)
