@@ -6,9 +6,9 @@ From Maltego Affiliation to GrapAPI User, including:
 
 From GraphAPI User to Maltego Affiliation.
 
-From Maltego Facebook Object to GraphAPI Connections.
+From Maltego Facebook Object to GraphAPI Connections (Requires Facebook Access Token).
 
-From GraphAPI Event to Maltego Affiliation.
+From GraphAPI Event to Maltego Affiliation (Requires Facebook Access Token).
 
 From GraphAPI Group to Maltego Affiliation. 
 
